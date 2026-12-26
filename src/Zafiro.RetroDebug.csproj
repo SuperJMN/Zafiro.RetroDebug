@@ -6,6 +6,10 @@
     <PackAsTool>true</PackAsTool>
     <ToolCommandName>retrodebug</ToolCommandName>
     <PackageId>Zafiro.RetroDebug</PackageId>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/SuperJMN/Zafiro.RetroDebug</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/SuperJMN/Zafiro.RetroDebug</PackageProjectUrl>
+    <PackageTags>debugger;retro;gameboy;nes;mastersystem;gamegear;megadrive;cli;mcp</PackageTags>
     <Version>0.1.0</Version>
     <Authors>SuperJMN</Authors>
     <Description>Scriptable Game Boy, NES, Master System, Game Gear and Mega Drive debugger.</Description>
