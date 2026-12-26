@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>retrodebug</AssemblyName>
+    <RootNamespace>RetroDebug</RootNamespace>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>retrodebug</ToolCommandName>
+    <PackageId>Zafiro.RetroDebug</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>SuperJMN</Authors>
+    <Description>Scriptable Game Boy, NES, Master System, Game Gear and Mega Drive debugger.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.9" />
+    <PackageReference Include="ModelContextProtocol" Version="1.4.0" />
+    <!-- Tool packages contain the operation adapters and their matching emulator assemblies. -->
+  </ItemGroup>
+  <PropertyGroup>
+    <GameBoyVersion>0.0.24</GameBoyVersion>
+    <GameBoyDir>$(NuGetPackageRoot)zafiro.gameboy.debug.mcp/$(GameBoyVersion)/</GameBoyDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageDownload Include="Zafiro.GameBoy.Debug.Mcp" Version="[$(GameBoyVersion)]" />
+    <Reference Include="$(GameBoyDir)tools/net10.0/any/Zafiro.*.dll" Private="true" />
+    <None Include="$(GameBoyDir)*LICENSE*.txt;$(GameBoyDir)THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="notices/GameBoy/" />
+  </ItemGroup>
+  <PropertyGroup>
+    <NesVersion>0.0.14</NesVersion>
+    <NesDir>$(NuGetPackageRoot)zafiro.nes.debug.mcp/$(NesVersion)/</NesDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageDownload Include="Zafiro.Nes.Debug.Mcp" Version="[$(NesVersion)]" />
+    <Reference Include="$(NesDir)tools/net10.0/any/Zafiro.*.dll" Private="true" />
+    <None Include="$(NesDir)*LICENSE*.txt;$(NesDir)THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="notices/Nes/" />
+  </ItemGroup>
+  <PropertyGroup>
+    <MasterSystemVersion>0.0.6</MasterSystemVersion>
+    <MasterSystemDir>$(NuGetPackageRoot)zafiro.mastersystem.debug.mcp/$(MasterSystemVersion)/</MasterSystemDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageDownload Include="Zafiro.MasterSystem.Debug.Mcp" Version="[$(MasterSystemVersion)]" />
+    <Reference Include="$(MasterSystemDir)tools/net10.0/any/Zafiro.*.dll" Private="true" />
+    <None Include="$(MasterSystemDir)*LICENSE*.txt;$(MasterSystemDir)THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="notices/MasterSystem/" />
+  </ItemGroup>
+  <PropertyGroup>
+    <MegaDriveVersion>0.0.2</MegaDriveVersion>
+    <MegaDriveDir>$(NuGetPackageRoot)zafiro.megadrive.debug.mcp/$(MegaDriveVersion)/</MegaDriveDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageDownload Include="Zafiro.MegaDrive.Debug.Mcp" Version="[$(MegaDriveVersion)]" />
+    <Reference Include="$(MegaDriveDir)tools/net10.0/any/Zafiro.*.dll" Private="true" />
+    <None Include="$(MegaDriveDir)*LICENSE*.txt;$(MegaDriveDir)THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="notices/MegaDrive/" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+# The RetroSharp Sprite Draw example built for Mega Drive.
+# Run from a directory containing sprite.gen and sprite.sym.
+open sprite.gen --symbols sprite.sym
+run 10
+assert x == 40
+screenshot before.png
+press right --frames 60
+read x y
+assert x == 100
+screenshot after.png
+sprites
+close

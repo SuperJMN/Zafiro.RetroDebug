@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Zafiro.RetroDebug.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Zafiro.RetroDebug.Tests.csproj" />
+  </Folder>
+</Solution>
