@@ -11,7 +11,7 @@ It needs no separate emulator, MCP registration or network service.
 | NES | nes | .nes | Zafiro.Nes.Debug.Mcp 0.0.14 | 43 |
 | Master System | sms | .sms | Zafiro.MasterSystem.Debug.Mcp 0.0.6 | 51 |
 | Game Gear | gg | .gg | shared with Master System | 51 |
-| Mega Drive / Genesis | md | .gen, .md, .bin, .smd | Zafiro.MegaDrive.Debug.Mcp 0.0.2 | 50 |
+| Mega Drive / Genesis | md | .gen, .md, .bin, .smd | Zafiro.MegaDrive.Debug.Mcp 0.0.3 | 50 |
 
 ## Start with a ROM
 

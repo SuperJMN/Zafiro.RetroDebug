@@ -49,7 +49,7 @@
     <None Include="$(MasterSystemDir)*LICENSE*.txt;$(MasterSystemDir)THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="notices/MasterSystem/" />
   </ItemGroup>
   <PropertyGroup>
-    <MegaDriveVersion>0.0.2</MegaDriveVersion>
+    <MegaDriveVersion>0.0.3</MegaDriveVersion>
     <MegaDriveDir>$(NuGetPackageRoot)zafiro.megadrive.debug.mcp/$(MegaDriveVersion)/</MegaDriveDir>
   </PropertyGroup>
   <ItemGroup>
