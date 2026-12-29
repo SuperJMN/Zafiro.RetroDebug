@@ -13,6 +13,14 @@ It needs no separate emulator, MCP registration or network service.
 | Game Gear | gg | .gg | shared with Master System | 51 |
 | Mega Drive / Genesis | md | .gen, .md, .bin, .smd | Zafiro.MegaDrive.Debug.Mcp 0.0.3 | 50 |
 
+## Install
+
+With the .NET 10 SDK, install the tool from NuGet:
+
+```sh
+dotnet tool install --global Zafiro.RetroDebug
+```
+
 ## Start with a ROM
 
 Build a RetroSharp cartridge and its matching symbols together. For example,
@@ -148,7 +156,7 @@ emulator, uses native symbol parsers and serves the original tool names.
 `sms` and `gg` select the same adapter. Use the correct extension or the
 native loader's system option. The CLI also accepts spaces in Sega labels.
 
-## Build and install locally
+## Build from source
 
 The .NET 10 SDK restores the pinned debugger packages and builds the CLI,
 including the emulator assemblies and their command adapters. No sibling
@@ -171,3 +179,10 @@ dotnet publish src -c Release -r linux-x64 --self-contained true \
 
 The NuGet package includes the debugger packages' third-party notices and
 license files under `notices/`. Keep those notices with binary distributions.
+
+## License
+
+The source code in this repository is available under the [MIT License](LICENSE).
+The NuGet package and standalone builds also contain the debugger packages, and
+the NES debugger includes code under WTFPL and GPL-3.0-or-later. Its terms apply
+to those binaries, so the package declares `MIT AND WTFPL AND GPL-3.0-or-later`.
